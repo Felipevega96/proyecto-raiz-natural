@@ -1,0 +1,849 @@
+{
+  "fuente": "API catálogo v2",
+  "extraido": "2026-12-01T06:05:00-05:00",
+  "total": 47,
+  "productos": [
+    {
+      "sku": "RN-014",
+      "nombre": "Paños de algodón",
+      "categoria": {
+        "nombre": "Hogar y limpieza",
+        "subcategoria": "Paños"
+      },
+      "precios": {
+        "venta": 21500,
+        "costo": 11400,
+        "moneda": "COP"
+      },
+      "proveedor": {
+        "nombre": "Alma Natural"
+      },
+      "activo": true,
+      "fecha_actualizacion": "2024-01-15"
+    },
+    {
+      "sku": "RN-018",
+      "nombre": "Pitillos de acero",
+      "categoria": {
+        "nombre": "Cocina",
+        "subcategoria": "Pitillos"
+      },
+      "precios": {
+        "venta": 57400,
+        "costo": 34800,
+        "moneda": "COP"
+      },
+      "proveedor": {
+        "nombre": "Raíces del Sur"
+      },
+      "activo": true,
+      "fecha_actualizacion": "2024-01-15"
+    },
+    {
+      "sku": "RN-021",
+      "nombre": "Tabla de bambú",
+      "categoria": {
+        "nombre": "Cocina",
+        "subcategoria": "Tabla"
+      },
+      "precios": {
+        "venta": "74.200",
+        "costo": 46900,
+        "moneda": "COP"
+      },
+      "proveedor": {
+        "nombre": "Raíces del Sur"
+      },
+      "activo": "si",
+      "fecha_actualizacion": "2024-01-15"
+    },
+    {
+      "sku": "RN-028",
+      "nombre": "Granola artesanal",
+      "categoria": {
+        "nombre": "Alimentos",
+        "subcategoria": "Granola"
+      },
+      "precios": {
+        "venta": 34200,
+        "costo": null,
+        "moneda": "COP"
+      },
+      "proveedor": {
+        "nombre": "EcoAndes Ltda"
+      },
+      "activo": true,
+      "fecha_actualizacion": "2024-01-15"
+    },
+    {
+      "sku": "RN-030",
+      "nombre": "Té de hierbas",
+      "categoria": {
+        "nombre": "Alimentos",
+        "subcategoria": "Té"
+      },
+      "precios": {
+        "venta": 31800,
+        "costo": 18100,
+        "moneda": "COP"
+      },
+      "proveedor": {
+        "nombre": "Bambú Colombia"
+      },
+      "activo": "true",
+      "fecha_actualizacion": "2024-01-15"
+    },
+    {
+      "sku": "RN-022",
+      "nombre": "Set de cubiertos",
+      "categoria": {
+        "nombre": "COCINA",
+        "subcategoria": "Set"
+      },
+      "precios": {
+        "venta": "25.700",
+        "costo": 12200,
+        "moneda": "COP"
+      },
+      "proveedor": {
+        "nombre": "Raíces del Sur"
+      },
+      "activo": true,
+      "fecha_actualizacion": "2024-01-15"
+    },
+    {
+      "sku": "RN-016",
+      "nombre": "Vinagre de limpieza",
+      "categoria": {
+        "nombre": "Hogar & Limpieza",
+        "subcategoria": "Vinagre"
+      },
+      "precios": {
+        "venta": 28200,
+        "costo": 15900,
+        "moneda": "COP"
+      },
+      "proveedor": {
+        "nombre": "Raíces del Sur"
+      },
+      "activo": "si",
+      "fecha_actualizacion": "2024-01-15"
+    },
+    {
+      "sku": "RN-042",
+      "nombre": "Matera reciclada",
+      "categoria": {
+        "nombre": "Jardín",
+        "subcategoria": "Matera"
+      },
+      "precios": {
+        "venta": "65.100",
+        "costo": 41400,
+        "moneda": "COP"
+      },
+      "proveedor": {
+        "nombre": "Bambú Colombia"
+      },
+      "activo": 1,
+      "fecha_actualizacion": "2024-01-15"
+    },
+    {
+      "sku": "RN-005",
+      "nombre": "Cepillo de bambú",
+      "categoria": {
+        "nombre": "Cuidado personal",
+        "subcategoria": "Cepillo"
+      },
+      "precios": {
+        "venta": "44.500",
+        "costo": 23000,
+        "moneda": "COP"
+      },
+      "proveedor": {
+        "nombre": "Tierra Fértil S.A.S"
+      },
+      "activo": "true",
+      "fecha_actualizacion": "2024-01-15"
+    },
+    {
+      "sku": "RN-031",
+      "nombre": "Mantequilla de maní",
+      "categoria": {
+        "nombre": "Alimentos",
+        "subcategoria": "Mantequilla"
+      },
+      "precios": {
+        "venta": 42300,
+        "costo": 28300,
+        "moneda": "COP"
+      },
+      "proveedor": {
+        "nombre": "Raíces del Sur"
+      },
+      "activo": "si",
+      "fecha_actualizacion": "2024-01-15"
+    },
+    {
+      "sku": "RN-018",
+      "nombre": "Pitillos de acero",
+      "categoria": {
+        "nombre": "Cocina",
+        "subcategoria": "Pitillos"
+      },
+      "precios": {
+        "venta": 51700,
+        "costo": 34800,
+        "moneda": "COP"
+      },
+      "proveedor": {
+        "nombre": "Raíces del Sur"
+      },
+      "activo": true,
+      "fecha_actualizacion": "2023-08-01"
+    },
+    {
+      "sku": "RN-008",
+      "nombre": "Aceite facial",
+      "categoria": {
+        "nombre": "Cuidado personal",
+        "subcategoria": "Aceite"
+      },
+      "precios": {
+        "venta": 34700,
+        "costo": 18800,
+        "moneda": "COP"
+      },
+      "proveedor": {
+        "nombre": "Verde Vivo S.A.S"
+      },
+      "activo": 1,
+      "fecha_actualizacion": "2024-01-15"
+    },
+    {
+      "sku": "RN-026",
+      "nombre": "Panela orgánica",
+      "categoria": {
+        "nombre": "alimentos",
+        "subcategoria": "Panela"
+      },
+      "precios": {
+        "venta": 32500,
+        "costo": 45500,
+        "moneda": "COP"
+      },
+      "proveedor": {
+        "nombre": "EcoAndes Ltda"
+      },
+      "activo": 1,
+      "fecha_actualizacion": "2024-01-15"
+    },
+    {
+      "sku": "RN-013",
+      "nombre": "Jabón para loza",
+      "categoria": {
+        "nombre": "Hogar & Limpieza",
+        "subcategoria": "Jabón"
+      },
+      "precios": {
+        "venta": 31000,
+        "costo": 18700,
+        "moneda": "COP"
+      },
+      "proveedor": null,
+      "activo": 1,
+      "fecha_actualizacion": "2024-01-15"
+    },
+    {
+      "sku": "RN-032",
+      "nombre": "Quinua",
+      "categoria": {
+        "nombre": "Alimentos",
+        "subcategoria": "Quinua"
+      },
+      "precios": {
+        "venta": 38000,
+        "costo": 20800,
+        "moneda": "COP"
+      },
+      "proveedor": {
+        "nombre": "EcoAndes Ltda"
+      },
+      "activo": 1,
+      "fecha_actualizacion": "2024-01-15"
+    },
+    {
+      "sku": "RN-001",
+      "nombre": "Champú sólido",
+      "categoria": {
+        "nombre": "Cuidado personal",
+        "subcategoria": "Champú"
+      },
+      "precios": {
+        "venta": 22600,
+        "costo": 12400,
+        "moneda": "COP"
+      },
+      "proveedor": {
+        "nombre": "EcoAndes Ltda"
+      },
+      "activo": "si",
+      "fecha_actualizacion": "2024-01-15"
+    },
+    {
+      "sku": "RN-015",
+      "nombre": "Recarga detergente",
+      "categoria": {
+        "nombre": "Hogar y limpieza",
+        "subcategoria": "Recarga"
+      },
+      "precios": {
+        "venta": 19200,
+        "costo": 10200,
+        "moneda": "COP"
+      },
+      "proveedor": {
+        "nombre": "Alma Natural"
+      },
+      "activo": "si",
+      "fecha_actualizacion": "2024-01-15"
+    },
+    {
+      "sku": "RN-003",
+      "nombre": "Desodorante natural",
+      "categoria": {
+        "nombre": "Cuidado personal",
+        "subcategoria": "Desodorante"
+      },
+      "precios": {
+        "venta": 57400,
+        "costo": 38600,
+        "moneda": "COP"
+      },
+      "proveedor": {
+        "nombre": "Alma Natural"
+      },
+      "activo": "true",
+      "fecha_actualizacion": "2024-01-15"
+    },
+    {
+      "sku": "RN-007",
+      "nombre": "Toallas reutilizables",
+      "categoria": {
+        "nombre": "CUIDADO PERSONAL",
+        "subcategoria": "Toallas"
+      },
+      "precios": {
+        "venta": 27300,
+        "costo": 18000,
+        "moneda": "COP"
+      },
+      "proveedor": {
+        "nombre": "EcoAndes Ltda"
+      },
+      "activo": 1,
+      "fecha_actualizacion": "2024-01-15"
+    },
+    {
+      "sku": "RN-024",
+      "nombre": "Filtro de café tela",
+      "categoria": {
+        "nombre": "Cocina",
+        "subcategoria": "Filtro"
+      },
+      "precios": {
+        "venta": 50800,
+        "costo": 28800,
+        "moneda": "COP"
+      },
+      "proveedor": {
+        "nombre": "Cosecha Limpia"
+      },
+      "activo": "si",
+      "fecha_actualizacion": "2024-01-15"
+    },
+    {
+      "sku": "RN-044",
+      "nombre": "Lombricompostera",
+      "categoria": {
+        "nombre": "Jardin",
+        "subcategoria": "Lombricompostera"
+      },
+      "precios": {
+        "venta": 107300,
+        "costo": 49500,
+        "moneda": "COP"
+      },
+      "proveedor": {
+        "nombre": "Bambú Colombia"
+      },
+      "activo": 1,
+      "fecha_actualizacion": "2024-01-15"
+    },
+    {
+      "sku": "RN-009",
+      "nombre": "Detergente ecológico",
+      "categoria": {
+        "nombre": "Hogar y limpieza",
+        "subcategoria": "Detergente"
+      },
+      "precios": {
+        "venta": "26.500",
+        "costo": 16500,
+        "moneda": "COP"
+      },
+      "proveedor": {
+        "nombre": "Alma Natural"
+      },
+      "activo": true,
+      "fecha_actualizacion": "2024-01-15"
+    },
+    {
+      "sku": "RN-025",
+      "nombre": "Café de origen",
+      "categoria": {
+        "nombre": "Alimentos",
+        "subcategoria": "Café"
+      },
+      "precios": {
+        "venta": 37500,
+        "costo": 17300,
+        "moneda": "COP"
+      },
+      "proveedor": {
+        "nombre": "Verde Vivo S.A.S"
+      },
+      "activo": true,
+      "fecha_actualizacion": "2024-01-15"
+    },
+    {
+      "sku": "RN-010",
+      "nombre": "Limpiador multiusos",
+      "categoria": {
+        "nombre": "Hogar y limpieza",
+        "subcategoria": "Limpiador"
+      },
+      "precios": {
+        "venta": 32200,
+        "costo": 19400,
+        "moneda": "COP"
+      },
+      "proveedor": {
+        "nombre": "Alma Natural"
+      },
+      "activo": true,
+      "fecha_actualizacion": "2024-01-15"
+    },
+    {
+      "sku": "RN-044",
+      "nombre": "Lombricompostera",
+      "categoria": {
+        "nombre": "Jardin",
+        "subcategoria": "Lombricompostera"
+      },
+      "precios": {
+        "venta": 96600,
+        "costo": 49500,
+        "moneda": "COP"
+      },
+      "proveedor": {
+        "nombre": "Bambú Colombia"
+      },
+      "activo": 1,
+      "fecha_actualizacion": "2023-08-01"
+    },
+    {
+      "sku": "RN-019",
+      "nombre": "Envoltura de cera",
+      "categoria": {
+        "nombre": "Cocina",
+        "subcategoria": "Envoltura"
+      },
+      "precios": {
+        "venta": 68600,
+        "costo": 36900,
+        "moneda": "COP"
+      },
+      "proveedor": null,
+      "activo": true,
+      "fecha_actualizacion": "2024-01-15"
+    },
+    {
+      "sku": "RN-020",
+      "nombre": "Tupper de vidrio",
+      "categoria": {
+        "nombre": "Cocina",
+        "subcategoria": "Tupper"
+      },
+      "precios": {
+        "venta": 62500,
+        "costo": 45000,
+        "moneda": "COP"
+      },
+      "proveedor": {
+        "nombre": "Cosecha Limpia"
+      },
+      "activo": "si",
+      "fecha_actualizacion": "2024-01-15"
+    },
+    {
+      "sku": "RN-002",
+      "nombre": "Jabón artesanal",
+      "categoria": {
+        "nombre": "Cuidado personal",
+        "subcategoria": "Jabón"
+      },
+      "precios": {
+        "venta": 31800,
+        "costo": 19800,
+        "moneda": "COP"
+      },
+      "proveedor": {
+        "nombre": "Bambú Colombia"
+      },
+      "activo": 1,
+      "fecha_actualizacion": "2024-01-15"
+    },
+    {
+      "sku": "RN-041",
+      "nombre": "Semillas nativas",
+      "categoria": {
+        "nombre": "Jardín",
+        "subcategoria": "Semillas"
+      },
+      "precios": {
+        "venta": 125100,
+        "costo": 60300,
+        "moneda": "COP"
+      },
+      "proveedor": {
+        "nombre": "Cosecha Limpia"
+      },
+      "activo": 1,
+      "fecha_actualizacion": "2024-01-15"
+    },
+    {
+      "sku": "RN-039",
+      "nombre": "Kit de huerta",
+      "categoria": {
+        "nombre": "Jardín",
+        "subcategoria": "Kit"
+      },
+      "precios": {
+        "venta": 58300,
+        "costo": 41500,
+        "moneda": "COP"
+      },
+      "proveedor": {
+        "nombre": "Bambú Colombia"
+      },
+      "activo": "si",
+      "fecha_actualizacion": "2024-01-15"
+    },
+    {
+      "sku": "RN-043",
+      "nombre": "Abono orgánico",
+      "categoria": {
+        "nombre": "Jardín",
+        "subcategoria": "Abono"
+      },
+      "precios": {
+        "venta": 125700,
+        "costo": 62700,
+        "moneda": "COP"
+      },
+      "proveedor": {
+        "nombre": "Bambú Colombia"
+      },
+      "activo": "si",
+      "fecha_actualizacion": "2024-01-15"
+    },
+    {
+      "sku": "RN-006",
+      "nombre": "Bálsamo labial",
+      "categoria": {
+        "nombre": "Cuidado personal",
+        "subcategoria": "Bálsamo"
+      },
+      "precios": {
+        "venta": 53600,
+        "costo": 32100,
+        "moneda": "COP"
+      },
+      "proveedor": {
+        "nombre": "Raíces del Sur"
+      },
+      "activo": "true",
+      "fecha_actualizacion": "2024-01-15"
+    },
+    {
+      "sku": "RN-004",
+      "nombre": "Crema corporal",
+      "categoria": {
+        "nombre": "Cuidado personal",
+        "subcategoria": "Crema"
+      },
+      "precios": {
+        "venta": 25500,
+        "costo": 13000,
+        "moneda": "COP"
+      },
+      "proveedor": {
+        "nombre": "Alma Natural"
+      },
+      "activo": "true",
+      "fecha_actualizacion": "2023-08-01"
+    },
+    {
+      "sku": "RN-017",
+      "nombre": "Termo acero",
+      "categoria": {
+        "nombre": "Cocina",
+        "subcategoria": "Termo"
+      },
+      "precios": {
+        "venta": 98400,
+        "costo": 56300,
+        "moneda": "COP"
+      },
+      "proveedor": {
+        "nombre": "Tierra Fértil S.A.S"
+      },
+      "activo": true,
+      "fecha_actualizacion": "2024-01-15"
+    },
+    {
+      "sku": "RN-037",
+      "nombre": "Snack natural",
+      "categoria": {
+        "nombre": "Mascotas",
+        "subcategoria": "Snack"
+      },
+      "precios": {
+        "venta": 65700,
+        "costo": 41600,
+        "moneda": "COP"
+      },
+      "proveedor": {
+        "nombre": "Cosecha Limpia"
+      },
+      "activo": true,
+      "fecha_actualizacion": "2024-01-15"
+    },
+    {
+      "sku": "RN-040",
+      "nombre": "Compost 5 kg",
+      "categoria": {
+        "nombre": "jardín",
+        "subcategoria": "Compost"
+      },
+      "precios": {
+        "venta": 106600,
+        "costo": null,
+        "moneda": "COP"
+      },
+      "proveedor": {
+        "nombre": "Verde Vivo S.A.S"
+      },
+      "activo": true,
+      "fecha_actualizacion": "2024-01-15"
+    },
+    {
+      "sku": "RN-011",
+      "nombre": "Esponja vegetal",
+      "categoria": {
+        "nombre": "hogar y limpieza ",
+        "subcategoria": "Esponja"
+      },
+      "precios": {
+        "venta": 17200,
+        "costo": 8300,
+        "moneda": "COP"
+      },
+      "proveedor": {
+        "nombre": "Alma Natural"
+      },
+      "activo": "si",
+      "fecha_actualizacion": "2024-01-15"
+    },
+    {
+      "sku": "RN-023",
+      "nombre": "Bolsa silicona",
+      "categoria": {
+        "nombre": "COCINA",
+        "subcategoria": "Bolsa"
+      },
+      "precios": {
+        "venta": 21700,
+        "costo": 30379,
+        "moneda": "COP"
+      },
+      "proveedor": {
+        "nombre": "Alma Natural"
+      },
+      "activo": "true",
+      "fecha_actualizacion": "2024-01-15"
+    },
+    {
+      "sku": "RN-029",
+      "nombre": "Cacao en polvo",
+      "categoria": {
+        "nombre": "alimentos",
+        "subcategoria": "Cacao"
+      },
+      "precios": {
+        "venta": "12.400",
+        "costo": 6900,
+        "moneda": "COP"
+      },
+      "proveedor": {
+        "nombre": "EcoAndes Ltda"
+      },
+      "activo": true,
+      "fecha_actualizacion": "2024-01-15"
+    },
+    {
+      "sku": "RN-012",
+      "nombre": "Bolsas compostables",
+      "categoria": {
+        "nombre": "Hogar y Limpieza",
+        "subcategoria": "Bolsas"
+      },
+      "precios": {
+        "venta": 32700,
+        "costo": null,
+        "moneda": "COP"
+      },
+      "proveedor": {
+        "nombre": "Cosecha Limpia"
+      },
+      "activo": true,
+      "fecha_actualizacion": "2024-01-15"
+    },
+    {
+      "sku": "RN-033",
+      "nombre": "Arena biodegradable",
+      "categoria": {
+        "nombre": "Mascotas",
+        "subcategoria": "Arena"
+      },
+      "precios": {
+        "venta": "58.500",
+        "costo": 27600,
+        "moneda": "COP"
+      },
+      "proveedor": {
+        "nombre": "Cosecha Limpia"
+      },
+      "activo": "true",
+      "fecha_actualizacion": "2024-01-15"
+    },
+    {
+      "sku": "RN-034",
+      "nombre": "Juguete de cáñamo",
+      "categoria": {
+        "nombre": "Mascota",
+        "subcategoria": "Juguete"
+      },
+      "precios": {
+        "venta": 63100,
+        "costo": 31600,
+        "moneda": "COP"
+      },
+      "proveedor": {
+        "nombre": "EcoAndes Ltda"
+      },
+      "activo": "si",
+      "fecha_actualizacion": "2024-01-15"
+    },
+    {
+      "sku": "RN-004",
+      "nombre": "Crema corporal",
+      "categoria": {
+        "nombre": "Cuidado personal",
+        "subcategoria": "Crema"
+      },
+      "precios": {
+        "venta": 28300,
+        "costo": 13000,
+        "moneda": "COP"
+      },
+      "proveedor": {
+        "nombre": "Alma Natural"
+      },
+      "activo": "true",
+      "fecha_actualizacion": "2024-01-15"
+    },
+    {
+      "sku": "RN-035",
+      "nombre": "Champú para perro",
+      "categoria": {
+        "nombre": "Mascotas",
+        "subcategoria": "Champú"
+      },
+      "precios": {
+        "venta": 64500,
+        "costo": 39400,
+        "moneda": "COP"
+      },
+      "proveedor": {
+        "nombre": "Raíces del Sur"
+      },
+      "activo": true,
+      "fecha_actualizacion": "2024-01-15"
+    },
+    {
+      "sku": "RN-036",
+      "nombre": "Bolsas para heces",
+      "categoria": {
+        "nombre": "Mascota",
+        "subcategoria": "Bolsas"
+      },
+      "precios": {
+        "venta": 16900,
+        "costo": 9400,
+        "moneda": "COP"
+      },
+      "proveedor": {
+        "nombre": "Tierra Fértil S.A.S"
+      },
+      "activo": "si",
+      "fecha_actualizacion": "2024-01-15"
+    },
+    {
+      "sku": "RN-027",
+      "nombre": "Miel de abejas",
+      "categoria": {
+        "nombre": "Alimentos",
+        "subcategoria": "Miel"
+      },
+      "precios": {
+        "venta": "12.800",
+        "costo": 8200,
+        "moneda": "COP"
+      },
+      "proveedor": {
+        "nombre": "Alma Natural"
+      },
+      "activo": true,
+      "fecha_actualizacion": "2024-01-15"
+    },
+    {
+      "sku": "RN-038",
+      "nombre": "Cama de algodón",
+      "categoria": {
+        "nombre": "Mascotas",
+        "subcategoria": "Cama"
+      },
+      "precios": {
+        "venta": 40400,
+        "costo": 21800,
+        "moneda": "COP"
+      },
+      "proveedor": {
+        "nombre": "Tierra Fértil S.A.S"
+      },
+      "activo": "true",
+      "fecha_actualizacion": "2024-01-15"
+    }
+  ]
+}
